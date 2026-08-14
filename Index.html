@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site de monitoria do Colégio Estadual Marechal Costa e Silva">
+    <title>Monitoria | Colégio Estadual Marechal Costa e Silva</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container header-content">
+
+            <div class="logo-area">
+                <div class="logo">CM</div>
+
+                <div>
+                    <h1>Colégio Estadual</h1>
+                    <span>Marechal Costa e Silva</span>
+                </div>
+            </div>
+
+            <button class="menu-button" id="menuButton">
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#inicio">Início</a>
+                <a href="#monitorias">Monitorias</a>
+                <a href="#materiais">Materiais</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="tag">PROGRAMA DE MONITORIA</span>
+
+                    <h2>
+                        Aprenda mais.<br>
+                        <strong>Supere seus desafios.</strong>
+                    </h2>
+
+                    <p>
+                        Encontre monitores, materiais de estudo e horários
+                        de atendimento para melhorar seu desempenho escolar.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#monitorias" class="button primary">
+                            Encontrar monitor
+                        </a>
+
+                        <a href="#materiais" class="button secondary">
+                            Ver materiais
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-icon">🎓</div>
+                    <h3>Estude com apoio</h3>
+                    <p>
+                        Tire suas dúvidas e aprenda com outros estudantes
+                        e professores.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- MONITORIAS -->
+        <section class="section" id="monitorias">
+
+            <div class="container">
+
+                <div class="section-title">
+                    <span class="tag">MONITORIAS</span>
+
+                    <h2>Encontre uma monitoria</h2>
+
+                    <p>
+                        Escolha uma disciplina e encontre o apoio necessário
+                        para seus estudos.
+                    </p>
+                </div>
+
+
+                <!-- BARRA DE BUSCA -->
+                <div class="search-area">
+
+                    <div class="search-box">
+                        <span>🔎</span>
+
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Pesquisar disciplina..."
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- FILTROS -->
+                <div class="filters">
+
+                    <button class="filter active" data-filter="todos">
+                        Todas
+                    </button>
+
+                    <button class="filter" data-filter="matematica">
+                        Matemática
+                    </button>
+
+                    <button class="filter" data-filter="portugues">
+                        Português
+                    </button>
+
+                    <button class="filter" data-filter="historia">
+                        História
+                    </button>
+
+                    <button class="filter" data-filter="ciencias">
+                        Ciências
+                    </button>
+
+                    <button class="filter" data-filter="ingles">
+                        Inglês
+                    </button>
+
+                </div>
+
+
+                <!-- CARDS -->
+                <div class="cards" id="monitorCards">
+
+                    <article class="card" data-category="matematica">
+
+                        <div class="card-top blue">
+                            <span>MATEMÁTICA</span>
+                            <div class="subject-icon">∑</div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <h3>Matemática</h3>
+
+                            <p>
+                                Equações, funções, geometria, porcentagem
+                                e preparação para provas.
+                            </p>
+
+                            <div class="monitor">
+                                <div class="avatar">AM</div>
+
+                                <div>
+                                    <strong>Monitor: Ana Martins</strong>
+                                    <small>2º ano</small>
+                                </div>
+                            </div>
+
+                            <div class="schedule">
+                                <span>📅 Segunda-feira</span>
+                                <span>🕐 14:00 - 16:00</span>
+                            </div>
+
+                            <button
+                                class="button card-button"
+                                onclick="showDetails('Matemática', 'Ana Martins', 'Segunda-feira, das 14h às 16h')"
+                            >
+                                Ver detalhes
+                            </button>
+
+                        </div>
+                    </article>
+
+
+                    <article class="card" data-category="portugues">
+
+                        <div class="card-top purple">
+                            <span>PORTUGUÊS</span>
+                            <div class="subject-icon">A</div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <h3>Língua Portuguesa</h3>
+
+                            <p>
+                                Gramática, interpretação de texto, literatura
+                                e produção textual.
+                            </p>
+
+                            <div class="monitor">
+                                <div class="avatar">JL</div>
+
+                                <div>
+                                    <strong>Monitor: João Lima</strong>
+                                    <small>3º ano</small>
+                                </div>
+                            </div>
+
+                            <div class="schedule">
+                                <span>📅 Terça-feira</span>
+                                <span>🕐 13:30 - 15:30</span>
+                            </div>
+
+                            <button
+                                class="button card-button"
+                                onclick="showDetails('Língua Portuguesa', 'João Lima', 'Terça-feira, das 13h30 às 15h30')"
+                            >
+                                Ver detalhes
+                            </button>
+
+                        </div>
+                    </article>
+
+
+                    <article class="card" data-category="historia">
+
+                        <div class="card-top orange">
+                            <span>HISTÓRIA</span>
+                            <div class="subject-icon">📚</div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <h3>História</h3>
+
+                            <p>
+                                História do Brasil, história mundial,
+                                exercícios e revisão para avaliações.
+                            </p>
+
+                            <div class="monitor">
+                                <div class="avatar">CS</div>
+
+                                <div>
+                                    <strong>Monitor: Carlos Souza</strong>
+                                    <small>3º ano</small>
+                                </div>
+                            </div>
+
+                            <div class="schedule">
+                                <span>📅 Quarta-feira</span>
+                                <span>🕐 14:00 - 16:00</span>
+                            </div>
+
+                            <button
+                                class="button card-button"
+                                onclick="showDetails('História', 'Carlos Souza', 'Quarta-feira, das 14h às 16h')"
+                            >
+                                Ver detalhes
+                            </button>
+
+                        </div>
+                    </article>
+
+
+                    <article class="card" data-category="ciencias">
+
+                        <div class="card-top green">
+                            <span>CIÊNCIAS</span>
+                            <div class="subject-icon">🔬</div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <h3>Ciências</h3>
+
+                            <p>
+                                Biologia, química, física e conteúdos
+                                fundamentais das ciências.
+                            </p>
+
+                            <div class="monitor">
+                                <div class="avatar">MR</div>
+
+                                <div>
+                                    <strong>Monitor: Maria Ribeiro</strong>
+                                    <small>2º ano</small>
+                                </div>
+                            </div>
+
+                            <div class="schedule">
+                                <span>📅 Quinta-feira</span>
+                                <span>🕐 13:00 - 15:00</span>
+                            </div>
+
+                            <button
+                                class="button card-button"
+                                onclick="showDetails('Ciências', 'Maria Ribeiro', 'Quinta-feira, das 13h às 15h')"
+                            >
+                                Ver detalhes
+                            </button>
+
+                        </div>
+                    </article>
+
+
+                    <article class="card" data-category="ingles">
+
+                        <div class="card-top red">
+                            <span>INGLÊS</span>
+                            <div class="subject-icon">EN</div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <h3>Língua Inglesa</h3>
+
+                            <p>
+                                Vocabulário, gramática, interpretação
+                                e conversação em inglês.
+                            </p>
+
+                            <div class="monitor">
+                                <div class="avatar">LP</div>
+
+                                <div>
+                                    <strong>Monitor: Lucas Pereira</strong>
+                                    <small>3º ano</small>
+                                </div>
+                            </div>
+
+                            <div class="schedule">
+                                <span>📅 Sexta-feira</span>
+                                <span>🕐 13:30 - 15:30</span>
+                            </div>
+
+                            <button
+                                class="button card-button"
+                                onclick="showDetails('Língua Inglesa', 'Lucas Pereira', 'Sexta-feira, das 13h30 às 15h30')"
+                            >
+                                Ver detalhes
+                            </button>
+
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="no-results" id="noResults">
+                    Nenhuma monitoria encontrada.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- MATERIAIS -->
+        <section class="materials section" id="materiais">
+
+            <div class="container">
+
+                <div class="section-title">
+                    <span class="tag">MATERIAIS</span>
+
+                    <h2>Materiais de estudo</h2>
+
+                    <p>
+                        Acesse conteúdos para complementar seus estudos.
+                    </p>
+                </div>
+
+                <div class="material-grid">
+
+                    <div class="material-card">
+                        <div class="material-icon">📖</div>
+                        <h3>Apostilas</h3>
+                        <p>
+                            Materiais de apoio organizados por disciplina.
+                        </p>
+                        <button onclick="materialAlert('Apostilas')">
+                            Acessar
+                        </button>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-icon">📝</div>
+                        <h3>Exercícios</h3>
+                        <p>
+                            Lista de exercícios para praticar os conteúdos.
+                        </p>
+                        <button onclick="materialAlert('Exercícios')">
+                            Acessar
+                        </button>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-icon">🎥</div>
+                        <h3>Videoaulas</h3>
+                        <p>
+                            Sugestões de videoaulas para reforçar a aprendizagem.
+                        </p>
+                        <button onclick="materialAlert('Videoaulas')">
+                            Acessar
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="about section" id="sobre">
+
+            <div class="container about-content">
+
+                <div>
+                    <span class="tag">SOBRE O PROJETO</span>
+
+                    <h2>
+                        Educação colaborativa
+                    </h2>
+
+                    <p>
+                        O programa de monitoria tem como objetivo aproximar
+                        estudantes que precisam de apoio daqueles que podem
+                        compartilhar seus conhecimentos.
+                    </p>
+
+                    <p>
+                        A proposta é criar um ambiente de aprendizagem
+                        colaborativa, ajudando os estudantes a desenvolver
+                        autonomia e melhorar seu desempenho.
+                    </p>
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <strong>5+</strong>
+                        <span>Disciplinas</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>10+</strong>
+                        <span>Monitores</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>100%</strong>
+                        <span>Colaborativo</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="contact section" id="contato">
+
+            <div class="container">
+
+                <div class="section-title">
+                    <span class="tag">CONTATO</span>
+
+                    <h2>Entre em contato</h2>
+
+                    <p>
+                        Tem alguma dúvida ou sugestão para a monitoria?
+                    </p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Digite seu nome"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Digite seu e-mail"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Digite sua mensagem"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="button primary">
+                        Enviar mensagem
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <h3>Colégio Estadual Marechal Costa e Silva</h3>
+                <p>
+                    Programa de Monitoria Estudantil
+                </p>
+            </div>
+
+            <div>
+                <p>© 2026 - Todos os direitos reservados.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">
+                ×
+            </button>
+
+            <span class="tag">MONITORIA</span>
+
+            <h2 id="modalTitle">Matemática</h2>
+
+            <div class="modal-info">
+
+                <p>
+                    <strong>👨‍🏫 Monitor:</strong>
+                    <span id="modalMonitor"></span>
+                </p>
+
+                <p>
+                    <strong>📅 Horário:</strong>
+                    <span id="modalSchedule"></span>
+                </p>
+
+                <p>
+                    <strong>📍 Local:</strong>
+                    Sala de Monitoria
+                </p>
+
+            </div>
+
+            <button class="button primary" onclick="closeModal()">
+                Fechar
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
